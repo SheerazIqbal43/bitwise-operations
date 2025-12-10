@@ -1,0 +1,5 @@
+{
+  "name": "Bitwise Operations",
+  "description": "An interactive educational tool to learn about bitwise operators (AND, OR, XOR, NOT, Left Shift, Right Shift) with step-by-step visual explanations and custom inputs.",
+  "requestFramePermissions": []
+}
